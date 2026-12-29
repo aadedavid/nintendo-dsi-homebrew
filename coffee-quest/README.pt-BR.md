@@ -6,7 +6,7 @@ Do primeiro coado ao palco do campeonato, com os gestos da bancada feitos na can
 
 <img src="telas/jogando.gif" alt="Coffee Quest, jogo de café e barista para Nintendo DS e DSi" width="256">
 
-**[Baixar Coffee Quest 0.7](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/coffee-quest-v0.7/coffeequest.nds)** · [Ver o trailer](press/trailer-pt.mp4) · [aadedavid.com](https://aadedavid.com)
+**[Baixar Coffee Quest 0.7](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/coffee-quest-v0.7/coffeequest.nds)** · [Ver o trailer](https://youtu.be/B4ihv-V6ylI) · [itch.io](https://aadedavid.itch.io/coffee-quest) · [aadedavid.com](https://aadedavid.com/br/games/coffee-quest)
 
 | | | | |
 |---|---|---|---|
@@ -47,7 +47,7 @@ O progresso fica em `coffeequest.sav`, na mesma pasta do jogo.
 Testado pelos autores num Nintendo DSi de verdade. As telas e os vídeos foram gravados em emulador.
 
 ## Vídeos
-[Trailer em português](press/trailer-pt.mp4) · [Trailer em inglês](press/trailer-en.mp4)
+[Trailer em português](https://youtu.be/B4ihv-V6ylI) · [Trailer em inglês](https://youtu.be/0oC2oeBAT_c)
 
 ## Créditos
 **[@aadedavid](https://github.com/aadedavid)** ([aadedavid.com](https://aadedavid.com)) e **@mattnozome**. Feito com ajuda de IA (Claude, da Anthropic) no código, na arte e nos textos.

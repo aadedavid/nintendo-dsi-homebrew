@@ -18,42 +18,42 @@ Four original games, a web browser and a camcorder for the Nintendo DS and DSi. 
 
 A little jar of raw clay, a whip made of water and a river that ran dry. It was our first game. We wanted to prove that a real exploration and action game could fit within the limits of the console. It became a story of our own, about clay, the dry backlands and *cordel*, the illustrated folk booklets of northeastern Brazil.
 
-[Read more](moringa/README.md) · [Trailer](moringa/press/trailer-en.mp4) · [Download](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/moringa-v0.9/moringa.nds)
+[Read more](moringa/README.md) · [Trailer](https://youtu.be/AOf13DwPMss) · [Download](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/moringa-v0.9/moringa.nds) · [itch.io](https://aadedavid.itch.io/moringa)
 
 ## Horário de Visita (Visiting Hours)
 <a href="horario-de-visita/README.md"><img src="horario-de-visita/telas/jogando.gif" alt="Horário de Visita (Visiting Hours), 2D horror game for Nintendo DS and DSi" width="200"></a>
 
 It is 3:33 a.m. in a hospital, and someone is calling from bed 13. It began as a request: a 2D horror game for the DSi that was scary for real. @yxmncr helped set the mood, and the setting became an abandoned hospital. The microphone and the cameras of the console are part of the scares. Ages 14 and up.
 
-[Read more](horario-de-visita/README.md) · [Trailer](horario-de-visita/press/trailer-en.mp4) · [Download](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/horario-de-visita-v0.9/visita.nds)
+[Read more](horario-de-visita/README.md) · [Trailer](https://youtu.be/vxUsTY3he_8) · [Download](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/horario-de-visita-v0.9/visita.nds) · [itch.io](https://aadedavid.itch.io/horario-de-visita)
 
 ## Coffee Quest
 <a href="coffee-quest/README.md"><img src="coffee-quest/telas/jogando.gif" alt="Coffee Quest, coffee and barista game for Nintendo DS and DSi" width="200"></a>
 
 Learn to make real coffee with a stylus, from your first pour-over to the championship stage. We made it to train a barista through play, from theory and beans to technique. Each mistake leaves a clue in the taste, and the customer's reaction tells you what to fix.
 
-[Read more](coffee-quest/README.md) · [Trailer](coffee-quest/press/trailer-en.mp4) · [Download](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/coffee-quest-v0.7/coffeequest.nds)
+[Read more](coffee-quest/README.md) · [Trailer](https://youtu.be/0oC2oeBAT_c) · [Download](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/coffee-quest-v0.7/coffeequest.nds) · [itch.io](https://aadedavid.itch.io/coffee-quest)
 
 ## Lumaré
 <a href="lumare/README.md"><img src="lumare/telas/jogando.gif" alt="Lumaré, 3D block-building and survival game for Nintendo DSi, with Brazilian folklore" width="200"></a>
 
 Your canoe ran aground on an island that is not on any map. We made it to bring the freedom to dig, gather and build in a 3D world to the DSi, in a Brazilian way: our forests, our tides and our monsters. By night come the Saci, the Mapinguari, the Boitatá, the Iara and the Headless Mule.
 
-[Read more](lumare/README.md) · [Trailer](lumare/press/trailer-en.mp4) · [Download](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/lumare-v0.11/lumare.nds)
+[Read more](lumare/README.md) · [Trailer](https://youtu.be/iUxpyJBhkNA) · [Download](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/lumare-v0.11/lumare.nds) · [itch.io](https://aadedavid.itch.io/lumare)
 
 ## Fresta
 <a href="fresta/README.md"><img src="fresta/telas/jogando.gif" alt="Fresta, lightweight web browser for Nintendo DSi" width="200"></a>
 
 A lightweight browser that opens today's websites on a Nintendo DSi. The browser that came with the DSi stopped keeping up with the web. Fresta, Portuguese for a narrow opening that lets light in, brings current HTTPS, HTML and CSS to a console with 16 MB of memory.
 
-[Read more](fresta/README.md) · [Trailer](fresta/press/trailer-en.mp4) · [Download](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/fresta-v0.5/Fresta.nds)
+[Read more](fresta/README.md) · [Trailer](https://youtu.be/YWpHuqiIqZU) · [Download](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/fresta-v0.5/Fresta.nds) · [itch.io](https://aadedavid.itch.io/fresta)
 
 ## Lume
 <a href="lume/README.md"><img src="lume/telas/tela-1.png" alt="Lume, camcorder app for the Nintendo DSi cameras" width="200"></a>
 
 Record video with sound using the two cameras of a Nintendo DSi, and watch it on the console. The DSi has two cameras, and we wanted to use them to film. Lume records straight to the SD card, with controls over light, color and speed.
 
-[Read more](lume/README.md) · [Download](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/lume-v0.3/lume.nds)
+[Read more](lume/README.md) · [Download](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/lume-v0.3/lume.nds) · [itch.io](https://aadedavid.itch.io/lume)
 
 ## Why we made this
 The DSi has two screens, a stylus, a microphone and two cameras. We wanted new things to do with all of them, with Brazilian stories, landscapes and folklore. The six projects were made in December 2026.

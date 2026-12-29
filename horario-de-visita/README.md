@@ -6,7 +6,7 @@ It is 3:33 a.m. in a hospital, and someone is calling from bed 13. Free and made
 
 <img src="telas/jogando.gif" alt="Horário de Visita (Visiting Hours), 2D horror game for Nintendo DS and DSi" width="256">
 
-**[Download Horário de Visita 0.9](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/horario-de-visita-v0.9/visita.nds)** · [Watch the trailer](press/trailer-en.mp4) · [aadedavid.com](https://aadedavid.com)
+**[Download Horário de Visita 0.9](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/horario-de-visita-v0.9/visita.nds)** · [Watch the trailer](https://youtu.be/vxUsTY3he_8) · [itch.io](https://aadedavid.itch.io/horario-de-visita) · [aadedavid.com](https://aadedavid.com/en/games/horario-de-visita)
 
 | | | | |
 |---|---|---|---|
@@ -49,7 +49,7 @@ Progress is saved in `horariodevisita.sav`, at the root of the SD card.
 Tested by the authors on a real Nintendo DSi. Screenshots and videos were recorded in an emulator.
 
 ## Videos
-[Trailer in English](press/trailer-en.mp4) · [Trailer in Portuguese](press/trailer-pt.mp4)
+[Trailer in English](https://youtu.be/vxUsTY3he_8) · [Trailer in Portuguese](https://youtu.be/s6pmVRle2vk)
 
 ## Credits
 **[@aadedavid](https://github.com/aadedavid)** ([aadedavid.com](https://aadedavid.com)), **@mattnozome** and **@yxmncr**. Made with help from AI (Claude, by Anthropic) for code, art and text.

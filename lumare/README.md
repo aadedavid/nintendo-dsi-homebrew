@@ -6,7 +6,7 @@ Your canoe ran aground on an island that is not on any map. Free and made in Bra
 
 <img src="telas/jogando.gif" alt="Lumaré, 3D block-building and survival game for Nintendo DSi, with Brazilian folklore" width="256">
 
-**[Download Lumaré 0.11](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/lumare-v0.11/lumare.nds)** · [Watch the trailer](press/trailer-en.mp4) · [aadedavid.com](https://aadedavid.com)
+**[Download Lumaré 0.11](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/lumare-v0.11/lumare.nds)** · [Watch the trailer](https://youtu.be/iUxpyJBhkNA) · [itch.io](https://aadedavid.itch.io/lumare) · [aadedavid.com](https://aadedavid.com/en/games/lumare)
 
 | | | | |
 |---|---|---|---|
@@ -51,7 +51,7 @@ Progress is saved in `lumare.sav`, at the root of the SD card.
 Tested by the authors on a real Nintendo DSi. Screenshots and videos were recorded in an emulator.
 
 ## Videos
-[Trailer in English](press/trailer-en.mp4) · [Trailer in Portuguese](press/trailer-pt.mp4)
+[Trailer in English](https://youtu.be/iUxpyJBhkNA) · [Trailer in Portuguese](https://youtu.be/msmFIsEozk0)
 
 ## Credits
 **[@aadedavid](https://github.com/aadedavid)** ([aadedavid.com](https://aadedavid.com)) and **@mattnozome**. Made with help from AI (Claude, by Anthropic) for code, art and text.

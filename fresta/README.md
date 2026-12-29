@@ -6,7 +6,7 @@ A lightweight browser that opens today's websites on a Nintendo DSi. Free and ma
 
 <img src="telas/jogando.gif" alt="Fresta, lightweight web browser for Nintendo DSi" width="256">
 
-**[Download Fresta 0.5](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/fresta-v0.5/Fresta.nds)** · [Watch the trailer](press/trailer-en.mp4) · [aadedavid.com](https://aadedavid.com)
+**[Download Fresta 0.5](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/fresta-v0.5/Fresta.nds)** · [Watch the trailer](https://youtu.be/YWpHuqiIqZU) · [itch.io](https://aadedavid.itch.io/fresta) · [aadedavid.com](https://aadedavid.com/en/games/fresta)
 
 | | | | |
 |---|---|---|---|
@@ -50,7 +50,7 @@ Run the console in DSi mode, on a WPA2 (AES) network at 2.4 GHz, set up under **
 Tested by the authors on a real Nintendo DSi. Screenshots and videos were recorded in an emulator.
 
 ## Videos
-[Trailer in English](press/trailer-en.mp4) · [Trailer in Portuguese](press/trailer-pt.mp4)
+[Trailer in English](https://youtu.be/YWpHuqiIqZU) · [Trailer in Portuguese](https://youtu.be/urHudZncxhg)
 
 ## Credits
 **[@aadedavid](https://github.com/aadedavid)** ([aadedavid.com](https://aadedavid.com)) and **@mattnozome**. Made with help from AI (Claude, by Anthropic) for code, art and text.
