@@ -4,7 +4,7 @@
 
 Record video with sound using the two cameras of a Nintendo DSi, and watch it on the console. Free and made in Brazil.
 
-**[Download Lume 0.3](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/lume-v0.3/lume.nds)** · [aadedavid.com](https://aadedavid.com)
+**[Download Lume 0.3](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/lume-v0.3/lume.nds)** · [itch.io](https://aadedavid.itch.io/lume) · [aadedavid.com](https://aadedavid.com/en/games/lume)
 
 | | | | |
 |---|---|---|---|

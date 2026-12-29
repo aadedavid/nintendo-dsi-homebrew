@@ -6,7 +6,7 @@ A little jar of raw clay, a whip made of water and a river that ran dry. Free an
 
 <img src="telas/jogando.gif" alt="Moringa, 2D action and exploration game for Nintendo DS and DSi" width="256">
 
-**[Download Moringa 0.9](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/moringa-v0.9/moringa.nds)** · [Watch the trailer](press/trailer-en.mp4) · [aadedavid.com](https://aadedavid.com)
+**[Download Moringa 0.9](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/moringa-v0.9/moringa.nds)** · [Watch the trailer](https://youtu.be/AOf13DwPMss) · [itch.io](https://aadedavid.itch.io/moringa) · [aadedavid.com](https://aadedavid.com/en/games/moringa)
 
 | | | | |
 |---|---|---|---|
@@ -49,7 +49,7 @@ Progress is saved in `moringa.sav`, at the root of the SD card.
 Tested by the authors on a real Nintendo DSi. Screenshots and videos were recorded in an emulator.
 
 ## Videos
-[Trailer in English](press/trailer-en.mp4) · [Trailer in Portuguese](press/trailer-pt.mp4)
+[Trailer in English](https://youtu.be/AOf13DwPMss) · [Trailer in Portuguese](https://youtu.be/OVF21EDCQvQ)
 
 ## Credits
 **[@aadedavid](https://github.com/aadedavid)** ([aadedavid.com](https://aadedavid.com)) and **@mattnozome**. Made with help from AI (Claude, by Anthropic) for code, art and text.

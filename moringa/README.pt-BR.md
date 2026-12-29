@@ -6,7 +6,7 @@ Uma jarrinha de barro cru, um chicote d'água e um rio que secou. Grátis e feit
 
 <img src="telas/jogando.gif" alt="Moringa, jogo de exploração e ação em 2D para Nintendo DS e DSi" width="256">
 
-**[Baixar Moringa 0.9](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/moringa-v0.9/moringa.nds)** · [Ver o trailer](press/trailer-pt.mp4) · [aadedavid.com](https://aadedavid.com)
+**[Baixar Moringa 0.9](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/moringa-v0.9/moringa.nds)** · [Ver o trailer](https://youtu.be/OVF21EDCQvQ) · [itch.io](https://aadedavid.itch.io/moringa) · [aadedavid.com](https://aadedavid.com/br/games/moringa)
 
 | | | | |
 |---|---|---|---|
@@ -47,7 +47,7 @@ O progresso fica em `moringa.sav`, na raiz do cartão.
 Testado pelos autores num Nintendo DSi de verdade. As telas e os vídeos foram gravados em emulador.
 
 ## Vídeos
-[Trailer em português](press/trailer-pt.mp4) · [Trailer em inglês](press/trailer-en.mp4)
+[Trailer em português](https://youtu.be/OVF21EDCQvQ) · [Trailer em inglês](https://youtu.be/AOf13DwPMss)
 
 ## Créditos
 **[@aadedavid](https://github.com/aadedavid)** ([aadedavid.com](https://aadedavid.com)) e **@mattnozome**. Feito com ajuda de IA (Claude, da Anthropic) no código, na arte e nos textos.

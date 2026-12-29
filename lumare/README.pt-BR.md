@@ -6,7 +6,7 @@ Sua canoa encalhou numa ilha que não está em nenhum mapa. Grátis e feito no B
 
 <img src="telas/jogando.gif" alt="Lumaré, jogo de construir e sobreviver em 3D no Nintendo DSi, com lendas do Brasil" width="256">
 
-**[Baixar Lumaré 0.11](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/lumare-v0.11/lumare.nds)** · [Ver o trailer](press/trailer-pt.mp4) · [aadedavid.com](https://aadedavid.com)
+**[Baixar Lumaré 0.11](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/lumare-v0.11/lumare.nds)** · [Ver o trailer](https://youtu.be/msmFIsEozk0) · [itch.io](https://aadedavid.itch.io/lumare) · [aadedavid.com](https://aadedavid.com/br/games/lumare)
 
 | | | | |
 |---|---|---|---|
@@ -49,7 +49,7 @@ O progresso fica em `lumare.sav`, na raiz do cartão.
 Testado pelos autores num Nintendo DSi de verdade. As telas e os vídeos foram gravados em emulador.
 
 ## Vídeos
-[Trailer em português](press/trailer-pt.mp4) · [Trailer em inglês](press/trailer-en.mp4)
+[Trailer em português](https://youtu.be/msmFIsEozk0) · [Trailer em inglês](https://youtu.be/iUxpyJBhkNA)
 
 ## Créditos
 **[@aadedavid](https://github.com/aadedavid)** ([aadedavid.com](https://aadedavid.com)) e **@mattnozome**. Feito com ajuda de IA (Claude, da Anthropic) no código, na arte e nos textos.

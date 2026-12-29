@@ -6,7 +6,7 @@ Learn to make real coffee with a stylus, from your first pour-over to the champi
 
 <img src="telas/jogando.gif" alt="Coffee Quest, coffee and barista game for Nintendo DS and DSi" width="256">
 
-**[Download Coffee Quest 0.7](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/coffee-quest-v0.7/coffeequest.nds)** · [Watch the trailer](press/trailer-en.mp4) · [aadedavid.com](https://aadedavid.com)
+**[Download Coffee Quest 0.7](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/coffee-quest-v0.7/coffeequest.nds)** · [Watch the trailer](https://youtu.be/0oC2oeBAT_c) · [itch.io](https://aadedavid.itch.io/coffee-quest) · [aadedavid.com](https://aadedavid.com/en/games/coffee-quest)
 
 | | | | |
 |---|---|---|---|
@@ -49,7 +49,7 @@ Progress is saved in `coffeequest.sav`, in the same folder as the game.
 Tested by the authors on a real Nintendo DSi. Screenshots and videos were recorded in an emulator.
 
 ## Videos
-[Trailer in English](press/trailer-en.mp4) · [Trailer in Portuguese](press/trailer-pt.mp4)
+[Trailer in English](https://youtu.be/0oC2oeBAT_c) · [Trailer in Portuguese](https://youtu.be/B4ihv-V6ylI)
 
 ## Credits
 **[@aadedavid](https://github.com/aadedavid)** ([aadedavid.com](https://aadedavid.com)) and **@mattnozome**. Made with help from AI (Claude, by Anthropic) for code, art and text.
