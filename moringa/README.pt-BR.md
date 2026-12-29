@@ -6,7 +6,7 @@ Uma jarrinha de barro cru, um chicote d'água e um rio que secou. Grátis e feit
 
 <img src="telas/jogando.gif" alt="Moringa, jogo de exploração e ação em 2D para Nintendo DS e DSi" width="256">
 
-**[Baixar Moringa 0.9](https://github.com/aadedavid/dsi-homebrew/releases/download/moringa-v0.9/moringa.nds)** · [Ver o trailer](press/trailer-pt.mp4) · [aadedavid.com](https://aadedavid.com)
+**[Baixar Moringa 0.9](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/moringa-v0.9/moringa.nds)** · [Ver o trailer](press/trailer-pt.mp4) · [aadedavid.com](https://aadedavid.com)
 
 | | | | |
 |---|---|---|---|
@@ -40,9 +40,9 @@ A olaria guardava em potes a última água do rio. As oleiras ensinaram o forno 
 O progresso fica em `moringa.sav`, na raiz do cartão.
 
 ## Como instalar
-1. Baixe o arquivo [moringa.nds](https://github.com/aadedavid/dsi-homebrew/releases/download/moringa-v0.9/moringa.nds).
+1. Baixe o arquivo [moringa.nds](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/moringa-v0.9/moringa.nds).
 2. Copie para o cartão de memória de um console que já abre homebrew e abra pelo TWiLight Menu++ ou por um cartucho. No computador, abra no emulador melonDS.
-3. Deu problema? Conte em [Issues](https://github.com/aadedavid/dsi-homebrew/issues), com o modelo do console e uma foto da tela.
+3. Deu problema? Conte em [Issues](https://github.com/aadedavid/nintendo-dsi-homebrew/issues), com o modelo do console e uma foto da tela.
 
 Testado pelos autores num Nintendo DSi de verdade. As telas e os vídeos foram gravados em emulador.
 

@@ -6,7 +6,7 @@ Do primeiro coado ao palco do campeonato, com os gestos da bancada feitos na can
 
 <img src="telas/jogando.gif" alt="Coffee Quest, jogo de café e barista para Nintendo DS e DSi" width="256">
 
-**[Baixar Coffee Quest 0.7](https://github.com/aadedavid/dsi-homebrew/releases/download/coffee-quest-v0.7/coffeequest.nds)** · [Ver o trailer](press/trailer-pt.mp4) · [aadedavid.com](https://aadedavid.com)
+**[Baixar Coffee Quest 0.7](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/coffee-quest-v0.7/coffeequest.nds)** · [Ver o trailer](press/trailer-pt.mp4) · [aadedavid.com](https://aadedavid.com)
 
 | | | | |
 |---|---|---|---|
@@ -40,9 +40,9 @@ Caneta em tudo. No leite, só a caneta despeja de longe; com um botão da outra 
 O progresso fica em `coffeequest.sav`, na mesma pasta do jogo.
 
 ## Como instalar
-1. Baixe o arquivo [coffeequest.nds](https://github.com/aadedavid/dsi-homebrew/releases/download/coffee-quest-v0.7/coffeequest.nds).
+1. Baixe o arquivo [coffeequest.nds](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/coffee-quest-v0.7/coffeequest.nds).
 2. Copie para o cartão de memória de um console que já abre homebrew e abra pelo TWiLight Menu++ ou por um cartucho. No computador, abra no emulador melonDS.
-3. Deu problema? Conte em [Issues](https://github.com/aadedavid/dsi-homebrew/issues), com o modelo do console e uma foto da tela.
+3. Deu problema? Conte em [Issues](https://github.com/aadedavid/nintendo-dsi-homebrew/issues), com o modelo do console e uma foto da tela.
 
 Testado pelos autores num Nintendo DSi de verdade. As telas e os vídeos foram gravados em emulador.
 

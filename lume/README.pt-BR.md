@@ -4,7 +4,7 @@
 
 Grave vídeos com som usando as duas câmeras do Nintendo DSi e assista no próprio console. Grátis e feito no Brasil.
 
-**[Baixar Lume 0.3](https://github.com/aadedavid/dsi-homebrew/releases/download/lume-v0.3/lume.nds)** · [aadedavid.com](https://aadedavid.com)
+**[Baixar Lume 0.3](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/lume-v0.3/lume.nds)** · [aadedavid.com](https://aadedavid.com)
 
 | | | | |
 |---|---|---|---|
@@ -42,9 +42,9 @@ Os vídeos ficam só no seu cartão. O Lume não acessa a internet.
 A caneta funciona em todos os botões da tela. No tocador, A pausa, esquerda e direita pulam 5 segundos e B volta. Vídeos e ajustes ficam na mesma pasta do aplicativo.
 
 ## Como instalar
-1. Baixe o arquivo [lume.nds](https://github.com/aadedavid/dsi-homebrew/releases/download/lume-v0.3/lume.nds).
+1. Baixe o arquivo [lume.nds](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/lume-v0.3/lume.nds).
 2. Copie para o cartão de memória de um console que já abre homebrew e abra pelo TWiLight Menu++ ou por um cartucho. Precisa de um DSi de verdade, em modo DSi: emulador não tem câmera.
-3. Deu problema? Conte em [Issues](https://github.com/aadedavid/dsi-homebrew/issues), com o modelo do console e uma foto da tela.
+3. Deu problema? Conte em [Issues](https://github.com/aadedavid/nintendo-dsi-homebrew/issues), com o modelo do console e uma foto da tela.
 
 Testado pelos autores num Nintendo DSi de verdade.
 

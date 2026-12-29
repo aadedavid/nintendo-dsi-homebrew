@@ -6,7 +6,7 @@ São 3h33 num hospital, e alguém chama do leito 13. Grátis e feito no Brasil.
 
 <img src="telas/jogando.gif" alt="Horário de Visita, jogo de terror em 2D para Nintendo DS e DSi" width="256">
 
-**[Baixar Horário de Visita 0.9](https://github.com/aadedavid/dsi-homebrew/releases/download/horario-de-visita-v0.9/visita.nds)** · [Ver o trailer](press/trailer-pt.mp4) · [aadedavid.com](https://aadedavid.com)
+**[Baixar Horário de Visita 0.9](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/horario-de-visita-v0.9/visita.nds)** · [Ver o trailer](press/trailer-pt.mp4) · [aadedavid.com](https://aadedavid.com)
 
 | | | | |
 |---|---|---|---|
@@ -40,9 +40,9 @@ Quem gosta de terror, tem 14 anos ou mais e curte se esconder, ler pistas e joga
 O progresso fica em `horariodevisita.sav`, na raiz do cartão.
 
 ## Como instalar
-1. Baixe o arquivo [visita.nds](https://github.com/aadedavid/dsi-homebrew/releases/download/horario-de-visita-v0.9/visita.nds).
+1. Baixe o arquivo [visita.nds](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/horario-de-visita-v0.9/visita.nds).
 2. Copie para o cartão de memória de um console que já abre homebrew e abra pelo TWiLight Menu++ ou por um cartucho. No computador, abra no emulador melonDS.
-3. Deu problema? Conte em [Issues](https://github.com/aadedavid/dsi-homebrew/issues), com o modelo do console e uma foto da tela.
+3. Deu problema? Conte em [Issues](https://github.com/aadedavid/nintendo-dsi-homebrew/issues), com o modelo do console e uma foto da tela.
 
 Testado pelos autores num Nintendo DSi de verdade. As telas e os vídeos foram gravados em emulador.
 

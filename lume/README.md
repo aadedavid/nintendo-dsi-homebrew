@@ -4,7 +4,7 @@
 
 Record video with sound using the two cameras of a Nintendo DSi, and watch it on the console. Free and made in Brazil.
 
-**[Download Lume 0.3](https://github.com/aadedavid/dsi-homebrew/releases/download/lume-v0.3/lume.nds)** · [aadedavid.com](https://aadedavid.com)
+**[Download Lume 0.3](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/lume-v0.3/lume.nds)** · [aadedavid.com](https://aadedavid.com)
 
 | | | | |
 |---|---|---|---|
@@ -12,7 +12,7 @@ Record video with sound using the two cameras of a Nintendo DSi, and watch it on
 
 *These screens come from an emulator, which has no camera, so the picture shown is a test pattern.*
 
-> The app is in Brazilian Portuguese. There is no English version yet. If you want one, say so in [Issues](https://github.com/aadedavid/dsi-homebrew/issues).
+> The app is in Brazilian Portuguese. There is no English version yet. If you want one, say so in [Issues](https://github.com/aadedavid/nintendo-dsi-homebrew/issues).
 
 ## Why it exists
 The DSi has two cameras, and we wanted to use them to film. Lume records straight to the SD card, with controls over light, color and speed.
@@ -44,9 +44,9 @@ Videos are saved only on your SD card. Lume never goes online.
 The stylus works on every on-screen button. In the player, A pauses, left and right jump 5 seconds and B goes back. Videos and settings are saved in the same folder as the app.
 
 ## How to install
-1. Download [lume.nds](https://github.com/aadedavid/dsi-homebrew/releases/download/lume-v0.3/lume.nds).
+1. Download [lume.nds](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/lume-v0.3/lume.nds).
 2. Copy it to the SD card of a console that already runs homebrew, and open it from TWiLight Menu++ or a flashcard. It needs a real DSi, in DSi mode: emulators have no camera.
-3. Something wrong? Tell us in [Issues](https://github.com/aadedavid/dsi-homebrew/issues), with your console model and a photo of the screen.
+3. Something wrong? Tell us in [Issues](https://github.com/aadedavid/nintendo-dsi-homebrew/issues), with your console model and a photo of the screen.
 
 Tested by the authors on a real Nintendo DSi.
 

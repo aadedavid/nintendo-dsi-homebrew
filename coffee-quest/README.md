@@ -6,13 +6,13 @@ Learn to make real coffee with a stylus, from your first pour-over to the champi
 
 <img src="telas/jogando.gif" alt="Coffee Quest, coffee and barista game for Nintendo DS and DSi" width="256">
 
-**[Download Coffee Quest 0.7](https://github.com/aadedavid/dsi-homebrew/releases/download/coffee-quest-v0.7/coffeequest.nds)** · [Watch the trailer](press/trailer-en.mp4) · [aadedavid.com](https://aadedavid.com)
+**[Download Coffee Quest 0.7](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/coffee-quest-v0.7/coffeequest.nds)** · [Watch the trailer](press/trailer-en.mp4) · [aadedavid.com](https://aadedavid.com)
 
 | | | | |
 |---|---|---|---|
 | ![Coffee Quest, screenshot 1](telas/tela-1.png) | ![Coffee Quest, screenshot 2](telas/tela-2.png) | ![Coffee Quest, screenshot 3](telas/tela-3.png) | ![Coffee Quest, screenshot 4](telas/tela-4.png) |
 
-> The game is in Brazilian Portuguese. There is no English version yet. If you want one, say so in [Issues](https://github.com/aadedavid/dsi-homebrew/issues).
+> The game is in Brazilian Portuguese. There is no English version yet. If you want one, say so in [Issues](https://github.com/aadedavid/nintendo-dsi-homebrew/issues).
 
 ## Why it exists
 We made it to train a barista through play, from theory and beans to technique. Each mistake leaves a clue in the taste, and the customer's reaction tells you what to fix.
@@ -42,9 +42,9 @@ Everything works with the stylus. When pouring milk, the stylus alone pours from
 Progress is saved in `coffeequest.sav`, in the same folder as the game.
 
 ## How to install
-1. Download [coffeequest.nds](https://github.com/aadedavid/dsi-homebrew/releases/download/coffee-quest-v0.7/coffeequest.nds).
+1. Download [coffeequest.nds](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/coffee-quest-v0.7/coffeequest.nds).
 2. Copy it to the SD card of a console that already runs homebrew, and open it from TWiLight Menu++ or a flashcard. On a computer, open it in the melonDS emulator.
-3. Something wrong? Tell us in [Issues](https://github.com/aadedavid/dsi-homebrew/issues), with your console model and a photo of the screen.
+3. Something wrong? Tell us in [Issues](https://github.com/aadedavid/nintendo-dsi-homebrew/issues), with your console model and a photo of the screen.
 
 Tested by the authors on a real Nintendo DSi. Screenshots and videos were recorded in an emulator.
 

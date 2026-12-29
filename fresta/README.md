@@ -6,13 +6,13 @@ A lightweight browser that opens today's websites on a Nintendo DSi. Free and ma
 
 <img src="telas/jogando.gif" alt="Fresta, lightweight web browser for Nintendo DSi" width="256">
 
-**[Download Fresta 0.5](https://github.com/aadedavid/dsi-homebrew/releases/download/fresta-v0.5/Fresta.nds)** · [Watch the trailer](press/trailer-en.mp4) · [aadedavid.com](https://aadedavid.com)
+**[Download Fresta 0.5](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/fresta-v0.5/Fresta.nds)** · [Watch the trailer](press/trailer-en.mp4) · [aadedavid.com](https://aadedavid.com)
 
 | | | | |
 |---|---|---|---|
 | ![Fresta, screenshot 1](telas/tela-1.png) | ![Fresta, screenshot 2](telas/tela-2.png) | ![Fresta, screenshot 3](telas/tela-3.png) | ![Fresta, screenshot 4](telas/tela-4.png) |
 
-> The app is in Brazilian Portuguese. There is no English version yet. If you want one, say so in [Issues](https://github.com/aadedavid/dsi-homebrew/issues).
+> The app is in Brazilian Portuguese. There is no English version yet. If you want one, say so in [Issues](https://github.com/aadedavid/nintendo-dsi-homebrew/issues).
 
 ## Why it exists
 The browser that came with the DSi stopped keeping up with the web. Fresta, Portuguese for a narrow opening that lets light in, brings current HTTPS, HTML and CSS to a console with 16 MB of memory.
@@ -43,9 +43,9 @@ Run the console in DSi mode, on a WPA2 (AES) network at 2.4 GHz, set up under **
 | L + R + START + SELECT | Close |
 
 ## How to install
-1. Download [Fresta.nds](https://github.com/aadedavid/dsi-homebrew/releases/download/fresta-v0.5/Fresta.nds).
+1. Download [Fresta.nds](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/fresta-v0.5/Fresta.nds).
 2. Copy it to the SD card of a console that already runs homebrew, and open it from TWiLight Menu++ or a flashcard. On a computer, open it in the melonDS emulator.
-3. Something wrong? Tell us in [Issues](https://github.com/aadedavid/dsi-homebrew/issues), with your console model and a photo of the screen.
+3. Something wrong? Tell us in [Issues](https://github.com/aadedavid/nintendo-dsi-homebrew/issues), with your console model and a photo of the screen.
 
 Tested by the authors on a real Nintendo DSi. Screenshots and videos were recorded in an emulator.
 
