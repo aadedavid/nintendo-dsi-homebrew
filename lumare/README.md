@@ -6,13 +6,13 @@ Your canoe ran aground on an island that is not on any map. Free and made in Bra
 
 <img src="telas/jogando.gif" alt="Lumaré, 3D block-building and survival game for Nintendo DSi, with Brazilian folklore" width="256">
 
-**[Download Lumaré 0.11](https://github.com/aadedavid/dsi-homebrew/releases/download/lumare-v0.11/lumare.nds)** · [Watch the trailer](press/trailer-en.mp4) · [aadedavid.com](https://aadedavid.com)
+**[Download Lumaré 0.11](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/lumare-v0.11/lumare.nds)** · [Watch the trailer](press/trailer-en.mp4) · [aadedavid.com](https://aadedavid.com)
 
 | | | | |
 |---|---|---|---|
 | ![Lumaré, screenshot 1](telas/tela-1.png) | ![Lumaré, screenshot 2](telas/tela-2.png) | ![Lumaré, screenshot 3](telas/tela-3.png) | ![Lumaré, screenshot 4](telas/tela-4.png) |
 
-> The game is in Brazilian Portuguese. There is no English version yet. If you want one, say so in [Issues](https://github.com/aadedavid/dsi-homebrew/issues).
+> The game is in Brazilian Portuguese. There is no English version yet. If you want one, say so in [Issues](https://github.com/aadedavid/nintendo-dsi-homebrew/issues).
 
 ## Why it exists
 We made it to bring the freedom to dig, gather and build in a 3D world to the DSi, in a Brazilian way: our forests, our tides and our monsters. By night come the Saci, the Mapinguari, the Boitatá, the Iara and the Headless Mule.
@@ -44,9 +44,9 @@ The sea rises and falls, and at the top of the hill stands a dark lighthouse. Li
 Progress is saved in `lumare.sav`, at the root of the SD card.
 
 ## How to install
-1. Download [lumare.nds](https://github.com/aadedavid/dsi-homebrew/releases/download/lumare-v0.11/lumare.nds).
+1. Download [lumare.nds](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/lumare-v0.11/lumare.nds).
 2. Copy it to the SD card of a console that already runs homebrew, and open it from TWiLight Menu++ or a flashcard. On a computer, open it in the melonDS emulator.
-3. Something wrong? Tell us in [Issues](https://github.com/aadedavid/dsi-homebrew/issues), with your console model and a photo of the screen.
+3. Something wrong? Tell us in [Issues](https://github.com/aadedavid/nintendo-dsi-homebrew/issues), with your console model and a photo of the screen.
 
 Tested by the authors on a real Nintendo DSi. Screenshots and videos were recorded in an emulator.
 

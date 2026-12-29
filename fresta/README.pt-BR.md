@@ -6,7 +6,7 @@ Um navegador leve para abrir sites de hoje no Nintendo DSi. Grátis e feito no B
 
 <img src="telas/jogando.gif" alt="Fresta, navegador leve para Nintendo DSi" width="256">
 
-**[Baixar Fresta 0.5](https://github.com/aadedavid/dsi-homebrew/releases/download/fresta-v0.5/Fresta.nds)** · [Ver o trailer](press/trailer-pt.mp4) · [aadedavid.com](https://aadedavid.com)
+**[Baixar Fresta 0.5](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/fresta-v0.5/Fresta.nds)** · [Ver o trailer](press/trailer-pt.mp4) · [aadedavid.com](https://aadedavid.com)
 
 | | | | |
 |---|---|---|---|
@@ -41,9 +41,9 @@ Use o DSi em modo DSi, com rede WPA2 (AES) em 2,4 GHz, configurada em **Configur
 | L + R + START + SELECT | Fechar |
 
 ## Como instalar
-1. Baixe o arquivo [Fresta.nds](https://github.com/aadedavid/dsi-homebrew/releases/download/fresta-v0.5/Fresta.nds).
+1. Baixe o arquivo [Fresta.nds](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/fresta-v0.5/Fresta.nds).
 2. Copie para o cartão de memória de um console que já abre homebrew e abra pelo TWiLight Menu++ ou por um cartucho. No computador, abra no emulador melonDS.
-3. Deu problema? Conte em [Issues](https://github.com/aadedavid/dsi-homebrew/issues), com o modelo do console e uma foto da tela.
+3. Deu problema? Conte em [Issues](https://github.com/aadedavid/nintendo-dsi-homebrew/issues), com o modelo do console e uma foto da tela.
 
 Testado pelos autores num Nintendo DSi de verdade. As telas e os vídeos foram gravados em emulador.
 

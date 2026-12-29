@@ -6,13 +6,13 @@ A little jar of raw clay, a whip made of water and a river that ran dry. Free an
 
 <img src="telas/jogando.gif" alt="Moringa, 2D action and exploration game for Nintendo DS and DSi" width="256">
 
-**[Download Moringa 0.9](https://github.com/aadedavid/dsi-homebrew/releases/download/moringa-v0.9/moringa.nds)** · [Watch the trailer](press/trailer-en.mp4) · [aadedavid.com](https://aadedavid.com)
+**[Download Moringa 0.9](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/moringa-v0.9/moringa.nds)** · [Watch the trailer](press/trailer-en.mp4) · [aadedavid.com](https://aadedavid.com)
 
 | | | | |
 |---|---|---|---|
 | ![Moringa, screenshot 1](telas/tela-1.png) | ![Moringa, screenshot 2](telas/tela-2.png) | ![Moringa, screenshot 3](telas/tela-3.png) | ![Moringa, screenshot 4](telas/tela-4.png) |
 
-> The game is in Brazilian Portuguese. There is no English version yet. If you want one, say so in [Issues](https://github.com/aadedavid/dsi-homebrew/issues).
+> The game is in Brazilian Portuguese. There is no English version yet. If you want one, say so in [Issues](https://github.com/aadedavid/nintendo-dsi-homebrew/issues).
 
 ## Why it exists
 It was our first game. We wanted to prove that a real exploration and action game could fit within the limits of the console. It became a story of our own, about clay, the dry backlands and *cordel*, the illustrated folk booklets of northeastern Brazil.
@@ -42,9 +42,9 @@ The pottery kept the last of the river's water in its jars. The potters taught t
 Progress is saved in `moringa.sav`, at the root of the SD card.
 
 ## How to install
-1. Download [moringa.nds](https://github.com/aadedavid/dsi-homebrew/releases/download/moringa-v0.9/moringa.nds).
+1. Download [moringa.nds](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/moringa-v0.9/moringa.nds).
 2. Copy it to the SD card of a console that already runs homebrew, and open it from TWiLight Menu++ or a flashcard. On a computer, open it in the melonDS emulator.
-3. Something wrong? Tell us in [Issues](https://github.com/aadedavid/dsi-homebrew/issues), with your console model and a photo of the screen.
+3. Something wrong? Tell us in [Issues](https://github.com/aadedavid/nintendo-dsi-homebrew/issues), with your console model and a photo of the screen.
 
 Tested by the authors on a real Nintendo DSi. Screenshots and videos were recorded in an emulator.
 

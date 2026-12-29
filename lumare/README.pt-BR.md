@@ -6,7 +6,7 @@ Sua canoa encalhou numa ilha que não está em nenhum mapa. Grátis e feito no B
 
 <img src="telas/jogando.gif" alt="Lumaré, jogo de construir e sobreviver em 3D no Nintendo DSi, com lendas do Brasil" width="256">
 
-**[Baixar Lumaré 0.11](https://github.com/aadedavid/dsi-homebrew/releases/download/lumare-v0.11/lumare.nds)** · [Ver o trailer](press/trailer-pt.mp4) · [aadedavid.com](https://aadedavid.com)
+**[Baixar Lumaré 0.11](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/lumare-v0.11/lumare.nds)** · [Ver o trailer](press/trailer-pt.mp4) · [aadedavid.com](https://aadedavid.com)
 
 | | | | |
 |---|---|---|---|
@@ -42,9 +42,9 @@ O mar sobe e desce, e no alto do morro há um farol apagado. Acenda o farol, e a
 O progresso fica em `lumare.sav`, na raiz do cartão.
 
 ## Como instalar
-1. Baixe o arquivo [lumare.nds](https://github.com/aadedavid/dsi-homebrew/releases/download/lumare-v0.11/lumare.nds).
+1. Baixe o arquivo [lumare.nds](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/lumare-v0.11/lumare.nds).
 2. Copie para o cartão de memória de um console que já abre homebrew e abra pelo TWiLight Menu++ ou por um cartucho. No computador, abra no emulador melonDS.
-3. Deu problema? Conte em [Issues](https://github.com/aadedavid/dsi-homebrew/issues), com o modelo do console e uma foto da tela.
+3. Deu problema? Conte em [Issues](https://github.com/aadedavid/nintendo-dsi-homebrew/issues), com o modelo do console e uma foto da tela.
 
 Testado pelos autores num Nintendo DSi de verdade. As telas e os vídeos foram gravados em emulador.
 

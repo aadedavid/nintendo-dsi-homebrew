@@ -6,13 +6,13 @@ It is 3:33 a.m. in a hospital, and someone is calling from bed 13. Free and made
 
 <img src="telas/jogando.gif" alt="Horário de Visita (Visiting Hours), 2D horror game for Nintendo DS and DSi" width="256">
 
-**[Download Horário de Visita 0.9](https://github.com/aadedavid/dsi-homebrew/releases/download/horario-de-visita-v0.9/visita.nds)** · [Watch the trailer](press/trailer-en.mp4) · [aadedavid.com](https://aadedavid.com)
+**[Download Horário de Visita 0.9](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/horario-de-visita-v0.9/visita.nds)** · [Watch the trailer](press/trailer-en.mp4) · [aadedavid.com](https://aadedavid.com)
 
 | | | | |
 |---|---|---|---|
 | ![Horário de Visita (Visiting Hours), screenshot 1](telas/tela-1.png) | ![Horário de Visita (Visiting Hours), screenshot 2](telas/tela-2.png) | ![Horário de Visita (Visiting Hours), screenshot 3](telas/tela-3.png) | ![Horário de Visita (Visiting Hours), screenshot 4](telas/tela-4.png) |
 
-> The game is in Brazilian Portuguese. There is no English version yet. If you want one, say so in [Issues](https://github.com/aadedavid/dsi-homebrew/issues).
+> The game is in Brazilian Portuguese. There is no English version yet. If you want one, say so in [Issues](https://github.com/aadedavid/nintendo-dsi-homebrew/issues).
 
 ## Why it exists
 It began as a request: a 2D horror game for the DSi that was scary for real. @yxmncr helped set the mood, and the setting became an abandoned hospital. The microphone and the cameras of the console are part of the scares.
@@ -42,9 +42,9 @@ Horror fans aged 14 and up who like hiding, reading clues and playing with headp
 Progress is saved in `horariodevisita.sav`, at the root of the SD card.
 
 ## How to install
-1. Download [visita.nds](https://github.com/aadedavid/dsi-homebrew/releases/download/horario-de-visita-v0.9/visita.nds).
+1. Download [visita.nds](https://github.com/aadedavid/nintendo-dsi-homebrew/releases/download/horario-de-visita-v0.9/visita.nds).
 2. Copy it to the SD card of a console that already runs homebrew, and open it from TWiLight Menu++ or a flashcard. On a computer, open it in the melonDS emulator.
-3. Something wrong? Tell us in [Issues](https://github.com/aadedavid/dsi-homebrew/issues), with your console model and a photo of the screen.
+3. Something wrong? Tell us in [Issues](https://github.com/aadedavid/nintendo-dsi-homebrew/issues), with your console model and a photo of the screen.
 
 Tested by the authors on a real Nintendo DSi. Screenshots and videos were recorded in an emulator.
 
